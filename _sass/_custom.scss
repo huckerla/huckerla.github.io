@@ -44,3 +44,16 @@
 .news-text {
   font-size: inherit;
 }
+
+/* Disable the theme's fade-in: content could stay invisible on fresh loads */
+.masthead,
+.greedy-nav,
+#main,
+.page__footer,
+.breadcrumbs,
+.page__hero,
+.page__hero--overlay {
+  -webkit-animation: none !important;
+  animation: none !important;
+  opacity: 1 !important;
+}
