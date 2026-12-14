@@ -13,6 +13,7 @@ You can view the documentation and the preprint for the package [here](https://e
 
 <div style="text-align: center;">
   <a href="https://xkcd.com/1319/">
-    <img src="https://imgs.xkcd.com/comics/automation.png" alt="Sorry, you should see a comic here :(" width="400" style="margin-top: 20px;">
+    <img src="/images/xkcd/automation.png" alt="Sorry, you should see a comic here :(" width="400" style="margin-top: 20px;">
   </a>
+  <br><small>Comic by Randall Munroe, <a href="https://xkcd.com/1319/">xkcd.com</a>, licensed under <a href="https://xkcd.com/license.html">CC BY-NC 2.5</a></small>
 </div>

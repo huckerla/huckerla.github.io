@@ -16,7 +16,8 @@ I enjoy connecting mathematical theory with practical statistical applications, 
 Feel free to [contact me](mailto:huckerla@math.hu-berlin.de) to discuss research ideas, collaborations, or questions about early stopping, iterative methods or spectral analysis.
 
 <div style="text-align: center;">
-  <a href="https://xkcd.com/552">
-    <img src="https://imgs.xkcd.com/comics/correlation.png" alt="Sorry, you should see a comic here :(" width="450" style="margin-top: 20px;">
+  <a href="https://xkcd.com/552/">
+    <img src="/images/xkcd/correlation.png" alt="Sorry, you should see a comic here :(" width="450" style="margin-top: 20px;">
   </a>
+  <br><small>Comic by Randall Munroe, <a href="https://xkcd.com/552/">xkcd.com</a>, licensed under <a href="https://xkcd.com/license.html">CC BY-NC 2.5</a></small>
 </div>
