@@ -57,3 +57,10 @@
   animation: none !important;
   opacity: 1 !important;
 }
+
+/* Slightly smaller base font size on larger screens (theme default: 18px) */
+@media (min-width: 48em) {
+  html {
+    font-size: 17px;
+  }
+}
