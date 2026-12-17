@@ -21,3 +21,38 @@ Feel free to [contact me](mailto:huckerla@math.hu-berlin.de) to discuss research
   </a>
   <br><small>Comic by Randall Munroe, <a href="https://xkcd.com/552/">xkcd.com</a>, licensed under <a href="https://xkcd.com/license.html">CC BY-NC 2.5</a></small>
 </div>
+
+## Recent news
+
+{% assign recent_news = site.news | sort: "date" | reverse %}
+<div class="news-container">
+  {% for item in recent_news limit: 2 %}
+    <div class="news-row">
+      <div class="news-date-box">
+        {{ item.date | date: "%m/%Y" }}
+      </div>
+      <div>
+        <div class="news-text news-preview">
+          {{ item.content | markdownify | remove: "<p>" | remove: "</p>" }}
+        </div>
+        <button type="button" class="news-more" hidden>Show more</button>
+      </div>
+    </div>
+  {% endfor %}
+</div>
+
+<script>
+  document.querySelectorAll('.news-preview').forEach(function (text) {
+    var button = text.nextElementSibling;
+    text.classList.add('news-clamp');
+    if (text.scrollHeight <= text.clientHeight + 1) {
+      text.classList.remove('news-clamp');
+      return;
+    }
+    button.hidden = false;
+    button.addEventListener('click', function () {
+      var clamped = text.classList.toggle('news-clamp');
+      button.textContent = clamped ? 'Show more' : 'Show less';
+    });
+  });
+</script>

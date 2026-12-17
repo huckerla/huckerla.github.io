@@ -69,3 +69,38 @@
 .page__content {
   max-width: 38em;
 }
+
+/* News preview on the home page: first three lines, "Show more" expands */
+.news-clamp {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
+
+.news-more {
+  margin-top: 0.3em;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  font-size: 0.85em;
+  color: #2979ab;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Quieter links: thin, light underline that gets stronger on hover */
+.page__content a,
+.news-more {
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  text-decoration-color: rgba(41, 121, 171, 0.35);
+}
+
+.page__content a:hover,
+.news-more:hover {
+  text-decoration-thickness: 1px;
+  text-decoration-color: currentColor;
+}
