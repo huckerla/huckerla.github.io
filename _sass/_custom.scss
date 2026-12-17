@@ -64,3 +64,8 @@
     font-size: 17px;
   }
 }
+
+/* Comfortable line length (about 75 characters per line) */
+.page__content {
+  max-width: 38em;
+}

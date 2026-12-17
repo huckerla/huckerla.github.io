@@ -9,6 +9,21 @@ author_profile: true
 {% assign four_months_ago = 'now' | date: "%s" | minus: 10368000 | plus: 0 %}
 
 <style>
+    /* Same text width as on the other pages, plus room for the pictures */
+  .page__content {
+    max-width: calc(38em + 200px);
+  }
+
+  .news-row {
+    padding-right: 200px;
+  }
+
+  @media (max-width: 700px) {
+    .news-row {
+      padding-right: 0;
+    }
+  }
+  
   .news-row.has-image {
     position: relative;
     padding-right: 200px;
