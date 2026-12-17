@@ -28,14 +28,14 @@ Feel free to [contact me](mailto:huckerla@math.hu-berlin.de) to discuss research
 <div class="news-container">
   {% for item in recent_news limit: 2 %}
     <div class="news-row">
-      <div class="news-date-box">
-        {{ item.date | date: "%m/%Y" }}
-      </div>
-      <div>
-        <div class="news-text news-preview">
-          {{ item.content | markdownify | remove: "<p>" | remove: "</p>" }}
+      <div class="pub-side">
+        <div class="news-date-box">
+          {{ item.date | date: "%m/%Y" }}
         </div>
-        <button type="button" class="news-more" hidden>Show more</button>
+        <button type="button" class="btn--research pub-button news-more" hidden>Show more</button>
+      </div>
+      <div class="news-text news-preview">
+        {{ item.content | markdownify | remove: "<p>" | remove: "</p>" }}
       </div>
     </div>
   {% endfor %}
@@ -43,7 +43,7 @@ Feel free to [contact me](mailto:huckerla@math.hu-berlin.de) to discuss research
 
 <script>
   document.querySelectorAll('.news-preview').forEach(function (text) {
-    var button = text.nextElementSibling;
+    var button = text.closest('.news-row').querySelector('.news-more');
     text.classList.add('news-clamp');
     if (text.scrollHeight <= text.clientHeight + 1) {
       text.classList.remove('news-clamp');
@@ -56,3 +56,25 @@ Feel free to [contact me](mailto:huckerla@math.hu-berlin.de) to discuss research
     });
   });
 </script>
+
+## Selected publications
+
+{% assign selected_publications = site.publications | where: "selected", true | sort: "date" | reverse %}
+<div class="news-container">
+  {% for post in selected_publications %}
+    <div class="news-row">
+      <div class="pub-side">
+        <div class="news-date-box">
+          {{ post.date | date: "%Y" }}
+        </div>
+        {% if post.paperurl contains "arxiv.org" %}
+          <a href="{{ post.paperurl | replace: '/pdf/', '/abs/' }}" class="btn--preprint pub-button">arXiv</a>
+        {% endif %}
+      </div>
+      <div class="news-text">
+        <a href="{{ post.link }}">{{ post.title }}</a>
+        <span class="pub-venue">{{ post.authors }} · {{ post.venue }}</span>
+      </div>
+    </div>
+  {% endfor %}
+</div>

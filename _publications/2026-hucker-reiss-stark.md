@@ -6,5 +6,8 @@ link: 'https://projecteuclid.org/journals/electronic-journal-of-statistics/volum
 paperurl: 'https://arxiv.org/pdf/2503.05542'
 citation: "<b>L. Hucker</b>, M. Reiß, T. Stark (2026). <i>Comparing regularisation paths of (conjugate) gradient estimators in ridge regression</i>. Electronic Journal of Statistics 20(1), 425–444. doi:10.1214/26-EJS2497"
 slides: '/files/slides/Comparing_regularisation_paths_EMS_2026.pdf'
+selected: true
+authors: "<b>L. Hucker</b>, M. Reiß, T. Stark"
+venue: "Electronic Journal of Statistics"
 category: publication
 ---

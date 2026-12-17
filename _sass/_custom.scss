@@ -80,15 +80,12 @@
 }
 
 .news-more {
-  margin-top: 0.3em;
-  padding: 0;
-  border: 0;
   background: none;
-  font: inherit;
-  font-size: 0.85em;
-  color: #2979ab;
-  text-decoration: underline;
-  cursor: pointer;
+  font-family: inherit;
+}
+
+.news-more[hidden] {
+  display: none;
 }
 
 /* Quieter links: thin, light underline that gets stronger on hover */
@@ -103,4 +100,34 @@
 .news-more:hover {
   text-decoration-thickness: 1px;
   text-decoration-color: currentColor;
+}
+
+/* Selected publications on the home page: authors and journal in small grey text */
+.pub-venue {
+  display: block;
+  font-size: 0.85em;
+  color: #7a8288;
+}
+
+/* Small arXiv label under the year of the selected publications */
+.pub-side {
+  text-align: center;
+}
+
+.pub-button {
+  margin-top: 0.4em;
+  margin-bottom: 0;
+  padding: 0 0.4em;
+  font-size: 0.75em;
+}
+
+@media (max-width: 600px) {
+  .pub-side {
+    text-align: left;
+  }
+
+  .pub-button {
+    margin-top: 0;
+    margin-left: 0.4em;
+  }
 }
