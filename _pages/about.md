@@ -78,3 +78,5 @@ Feel free to [contact me](mailto:huckerla@math.hu-berlin.de) to discuss research
     </div>
   {% endfor %}
 </div>
+
+<p class="pub-more"><a href="{{ '/publications/' | relative_url }}">All publications →</a></p>
