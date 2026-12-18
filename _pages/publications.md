@@ -6,14 +6,20 @@ author_profile: true
 ---
 
 {% assign publications = site.publications | sort: "date" | reverse %}
+{% assign previous_year = "" %}
 <div class="news-container">
   {% for post in publications %}
-    <div class="news-row">
-      <div class="pub-side">
-        <div class="news-date-box">
-          {{ post.date | date: "%Y" }}{% if post.category == "preprint" %}+{% endif %}
+    {% assign year = post.date | date: "%Y" %}
+    <div class="news-row{% if year != previous_year and forloop.first == false %} pub-year-start{% endif %}">
+      {% if year != previous_year %}
+        <div class="pub-side">
+          <div class="news-date-box">
+            {{ year }}
+          </div>
         </div>
-      </div>
+      {% else %}
+        <div class="pub-side pub-side--empty"></div>
+      {% endif %}
       <div class="news-text">
         <a href="{{ post.link }}">{{ post.title }}</a>
         <span class="pub-venue">{{ post.authors }} · {{ post.venue }}{% if post.details %} {{ post.details }}{% endif %}</span>
@@ -29,6 +35,7 @@ author_profile: true
         <div class="pub-cite" hidden>{{ post.citation }}</div>
       </div>
     </div>
+    {% assign previous_year = year %}
   {% endfor %}
 </div>
 

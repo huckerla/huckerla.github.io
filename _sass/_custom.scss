@@ -222,3 +222,15 @@
   color: #494e52;
   text-decoration: underline;
 }
+
+/* Publications page: thin line between years */
+.page__content .pub-year-start {
+  padding-top: 1.25rem;
+  border-top: 1px solid #f2f3f3;
+}
+
+@media (max-width: 600px) {
+  .pub-side--empty {
+    display: none;
+  }
+}
