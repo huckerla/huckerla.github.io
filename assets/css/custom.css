@@ -1,15 +1,11 @@
 /* ===== NEWS LAYOUT ===== */
-
-.page__content .news-container {
-    margin-top: 1.5em;
-}
+/* Spacing (above the list, between rows) is set in _sass/_custom.scss */
 
 /* row layout */
 .page__content .news-row {
     display: grid;
     grid-template-columns: 90px 1fr;
     gap: 1.2em;
-    margin-bottom: 1em;
     align-items: start;
 }
 
