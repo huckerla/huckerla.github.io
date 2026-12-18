@@ -41,6 +41,8 @@ Feel free to [contact me](mailto:huckerla@math.hu-berlin.de) to discuss research
   {% endfor %}
 </div>
 
+<p class="pub-more"><a href="{{ '/news/' | relative_url }}">More news →</a></p>
+
 <script>
   document.querySelectorAll('.news-preview').forEach(function (text) {
     var button = text.closest('.news-row').querySelector('.news-more');
