@@ -8,5 +8,6 @@ citation: "<b>L. Hucker</b>, M. Wahl (2023). <i>A note on the prediction error o
 selected: true
 authors: "<b>L. Hucker</b>, M. Wahl"
 venue: "Theory of Probability and Mathematical Statistics"
+details: "109, 37–53"
 category: publication
 ---

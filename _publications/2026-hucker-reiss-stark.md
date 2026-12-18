@@ -9,5 +9,6 @@ slides: '/files/slides/Comparing_regularisation_paths_EMS_2026.pdf'
 selected: true
 authors: "<b>L. Hucker</b>, M. Reiß, T. Stark"
 venue: "Electronic Journal of Statistics"
+details: "20(1), 425–444"
 category: publication
 ---

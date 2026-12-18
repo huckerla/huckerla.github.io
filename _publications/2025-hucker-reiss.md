@@ -9,5 +9,6 @@ slides: "https://statmathappli.mathnum.inrae.fr/sites/default/files/Laura_Hucker
 selected: true
 authors: "<b>L. Hucker</b>, M. Reiß"
 venue: "Numerische Mathematik"
+details: "157(5), 1739–1791"
 category: publication
 ---
