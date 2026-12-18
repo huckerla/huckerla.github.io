@@ -20,7 +20,7 @@
   max-width: 400px;
 }
 
-/* overlay effect (full height and width) - lays on top of the container */
+/* Overlay effect (full height and width) - lays on top of the container */
 .overlay {
   position: absolute;
   top: 0;
@@ -147,4 +147,39 @@
 .greedy-nav .visible-links .masthead__menu-item--current a:before {
   height: 2px;
   transform: scaleX(1);
+}
+
+/* Vertical spacing, the same on every tab:
+   paragraphs 0.8rem < heading -> content 1rem < list items 1.25rem
+   < page title -> content 2rem < new section 2.5rem */
+.page__title {
+  margin-bottom: 2rem;
+}
+
+.page__content > :first-child,
+.page__content > style:first-child + *,
+.archive > .page__title + .list__item .archive__item-title {
+  margin-top: 0;
+}
+
+.page__content p,
+.archive p {
+  margin: 0 0 0.8rem;
+}
+
+.page__content h2 {
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.page__content .news-container {
+  margin-top: 0;
+}
+
+.page__content .news-row {
+  margin-bottom: 1.25rem;
+}
+
+.archive .archive__item-title {
+  margin-top: 1.25rem;
 }
