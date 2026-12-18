@@ -234,3 +234,15 @@
     display: none;
   }
 }
+
+/* Software page: button row inside a section heading, above its line */
+.h2-links {
+  display: block;
+  margin-top: 0.5rem;
+  font-size: 0.8em;
+  font-weight: normal;
+}
+
+.h2-links .pub-button {
+  margin: 0 0.3em 0 0;
+}
