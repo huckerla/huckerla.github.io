@@ -24,7 +24,7 @@ author_profile: true
           {% if post.paperurl contains "arxiv.org" and post.category != "preprint" %}<a href="{{ post.paperurl | replace: '/pdf/', '/abs/' }}" class="btn--preprint pub-button">arXiv</a>{% endif %}
           {% if post.slides %}<a href="{{ post.slides }}" class="btn--research pub-button">slides</a>{% endif %}
           {% if post.github %}<a href="{{ post.github }}" class="btn--research pub-button">code</a>{% endif %}
-          <button type="button" class="pub-cite-toggle" aria-expanded="false">full reference ▾</button>
+          <button type="button" class="pub-cite-toggle" aria-expanded="false">cite ▾</button>
         </div>
         <div class="pub-cite" hidden>{{ post.citation }}</div>
       </div>
@@ -38,7 +38,7 @@ author_profile: true
     button.addEventListener('click', function () {
       cite.hidden = !cite.hidden;
       button.setAttribute('aria-expanded', String(!cite.hidden));
-      button.textContent = cite.hidden ? 'full reference ▾' : 'full reference ▴';
+      button.textContent = cite.hidden ? 'cite ▾' : 'cite ▴';
     });
   });
 </script>
