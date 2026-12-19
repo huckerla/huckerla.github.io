@@ -21,7 +21,7 @@ author_profile: true
         <div class="pub-side pub-side--empty"></div>
       {% endif %}
       <div class="news-text">
-        <a href="{{ post.link }}">{{ post.title }}</a>
+        <a href="{{ post.link }}" class="pub-title">{{ post.title }}</a>
         <span class="pub-venue">{{ post.authors }} · {{ post.venue }}{% if post.details %} {{ post.details }}{% endif %}</span>
         <div class="pub-links">
           {% if post.category == "publication" %}<a href="{{ post.link }}" class="btn--research pub-button">publication</a>{% endif %}

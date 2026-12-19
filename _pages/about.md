@@ -74,7 +74,7 @@ Feel free to [contact me](mailto:huckerla@math.hu-berlin.de) to discuss research
         {% endif %}
       </div>
       <div class="news-text">
-        <a href="{{ post.link }}">{{ post.title }}</a>
+        <a href="{{ post.link }}" class="pub-title">{{ post.title }}</a>
         <span class="pub-venue">{{ post.authors }} · {{ post.venue }}</span>
       </div>
     </div>

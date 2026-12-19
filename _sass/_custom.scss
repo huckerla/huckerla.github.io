@@ -109,6 +109,18 @@
   color: #7a8288;
 }
 
+/* Publication titles: dark text, underline only on hover */
+.page__content a.pub-title {
+  color: #494e52;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.page__content a.pub-title:hover {
+  text-decoration: underline;
+  text-decoration-color: currentColor;
+}
+
 /* Small arXiv label under the year of the selected publications */
 .pub-side {
   text-align: center;
